@@ -33,3 +33,4 @@ date,config_id,bar_min,range_high,range_low,range_pct,flags,outcome,entry,stop,t
 2026-11-24,00c5314f,1,26509.75,26110.00,0.01519,below_ema;range_wide,filtered,,,,,,,,,,2026-11-24T22:30Z
 2026-11-25,00c5314f,1,25509.75,25027.50,0.01908,below_ema;range_wide,filtered,,,,,,,,,,2026-11-25T22:30Z
 2026-11-30,00c5314f,1,27100.00,26902.00,0.00733,below_ema;gap,filtered,,,,,,,,,,2026-11-30T22:30Z
+2026-12-01,00c5314f,1,27439.25,27140.50,0.01095,below_ema;range_wide,filtered,,,,,,,,,,2026-12-01T22:30Z
