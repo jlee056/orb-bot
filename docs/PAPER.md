@@ -6,7 +6,7 @@ Each trade is sized to risk about $75. The "$5,000 account" column shows what th
 
 Paper fills are optimistic: Alpaca's simulator does not model slippage or market impact.
 
-**Days logged:** 35 (2026-10-12 to 2026-11-30)  
+**Days logged:** 36 (2026-10-12 to 2026-12-01)  
 **Trades closed:** 0  
 **Missed signals:** 1 (the engine saw a breakout but no order went out)  
 
@@ -16,6 +16,7 @@ Paper fills are optimistic: Alpaca's simulator does not model slippage or market
 
 | Date | Outcome | Shares | Entry | Stop | Target | Exit | Result (R) | Practice profit | $5,000 account |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-01 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-30 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-27 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-25 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
@@ -35,7 +36,6 @@ Paper fills are optimistic: Alpaca's simulator does not model slippage or market
 | 2026-11-05 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-04 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-03 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
-| 2026-11-02 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 
 ## Other orders in this account
 
