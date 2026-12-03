@@ -6,16 +6,28 @@ Each trade is sized to risk about $75. The "$5,000 account" column shows what th
 
 Paper fills are optimistic: Alpaca's simulator does not model slippage or market impact.
 
-**Days logged:** 37 (2026-10-12 to 2026-12-02)  
-**Trades closed:** 0  
+**Days logged:** 38 (2026-10-12 to 2026-12-03)  
+**Trades closed:** 1  
+**Win rate:** 100% (1 of 1)  
+**Average result:** +1.13 R per trade (NQ backtest: +0.13 R)  
+**Practice profit:** $69  
+**Same trades in a $5,000 account:** $23  
 **Missed signals:** 1 (the engine saw a breakout but no order went out)  
 
-20 more trades needed before this record means much. With fewer than 20 trades, any result is mostly luck.
+19 more trades needed before this record means much. With fewer than 20 trades, any result is mostly luck.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/paper-dark.png">
+  <img src="charts/paper.png" alt="Cumulative paper-trading result in R against the backtest average and normal range" width="900">
+</picture>
+
+The grey band is the range the NQ futures backtest predicts about 95% of the time. QQQ is a different instrument on the same index, so treat it as a guide.
 
 ## Last 20 sessions
 
 | Date | Outcome | Shares | Entry | Stop | Target | Exit | Result (R) | Practice profit | $5,000 account |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | Hit target | 21 | 669.47 | 666.55 | 672.73 | 672.77 | +1.13 | $69 | $23 |
 | 2026-12-02 | No breakout |  |  |  |  |  |  |  |  |
 | 2026-12-01 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-30 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
@@ -35,7 +47,6 @@ Paper fills are optimistic: Alpaca's simulator does not model slippage or market
 | 2026-11-09 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-06 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-05 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
-| 2026-11-04 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 
 ## Other orders in this account
 
