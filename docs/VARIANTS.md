@@ -36,9 +36,9 @@ A late close is an execution failure, even if its profit is positive. Results in
 
 | Variant | Days | Signals | Win rate | Avg R | Total R |
 |---|---|---|---|---|---|
-| `base` | 37 | 1 | 100% | +0.94 | +0.94 |
-| `orb5` | 34 | 33 | 24% | +0.04 | +1.37 |
-| `both60` | 34 | 10 | 70% | +0.02 | +0.23 |
+| `base` | 38 | 1 | 100% | +0.94 | +0.94 |
+| `orb5` | 35 | 34 | 24% | +0.01 | +0.37 |
+| `both60` | 35 | 10 | 70% | +0.02 | +0.23 |
 
 ## Rules for judging, fixed in advance
 
