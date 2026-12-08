@@ -36,3 +36,4 @@ date,config_id,source,outcome,shares,entry,stop,target,exit,profit,R,shares_5k,p
 2026-12-03,f050443e,alpaca-paper/alpaca-iex,target,21,669.60,666.55,672.73,672.76,66.39,1.037,7,22.13,target,0.797,2026-12-03T21:03Z
 2026-12-04,f050443e,alpaca-paper/alpaca-iex,no_breakout,,,,,,,,,,no_breakout,,2026-12-04T21:03Z
 2026-12-07,f050443e,alpaca-paper/alpaca-iex,no_breakout,,,,,,,,,,no_breakout,,2026-12-07T21:03Z
+2026-12-08,f050443e,alpaca-paper/alpaca-iex,stop,19,645.27,648.89,642.59,648.91,-69.16,-1.006,7,-25.48,stop,-1.005,2026-12-08T21:03Z
