@@ -6,7 +6,7 @@ Each trade is sized to risk about $75. The "$5,000 account" column shows what th
 
 Paper fills are optimistic: Alpaca's simulator does not model slippage or market impact.
 
-**Days logged:** 41 (2026-10-12 to 2026-12-08)  
+**Days logged:** 42 (2026-10-12 to 2026-12-09)  
 **Trades closed:** 1  
 **Win rate:** 100% (1 of 1)  
 **Average result:** +1.13 R per trade (NQ backtest: +0.13 R)  
@@ -27,6 +27,7 @@ The grey band is the range the NQ futures backtest predicts about 95% of the tim
 
 | Date | Outcome | Shares | Entry | Stop | Target | Exit | Result (R) | Practice profit | $5,000 account |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-12-08 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-12-07 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-12-04 | No breakout |  |  |  |  |  |  |  |  |
@@ -46,7 +47,6 @@ The grey band is the range the NQ futures backtest predicts about 95% of the tim
 | 2026-11-13 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-12 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 | 2026-11-11 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
-| 2026-11-10 | Skipped (trend filter) |  |  |  |  |  |  |  |  |
 
 ## Other orders in this account
 
