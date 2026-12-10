@@ -2,7 +2,7 @@
 
 What the bot would have done each trading day since the settings were frozen on 2026-10-12. This page is rebuilt automatically after every close by `forward_run.py` and `forward_report.py`. No orders are placed; prices are Yahoo's NQ futures data, which runs about 10 minutes late. The log replays finished sessions, so the delay does not affect it.
 
-**Days logged:** 41 (2026-10-12 to 2026-12-09)  
+**Days logged:** 42 (2026-10-12 to 2026-12-10)  
 **Signals taken:** 1  
 **Win rate:** 100% (1 of 1)  
 **Average result:** +0.94 R per trade (backtest: +0.13 R)  
@@ -21,6 +21,7 @@ The grey band is where the backtest says the record should sit about 95% of the 
 
 | Date | Outcome | Entry | Stop | Target | Exit | Result (R) | Profit, 1 contract | Over $75 risk budget |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | Skipped (trend filter) |  |  |  |  |  |  |  |
 | 2026-12-09 | Skipped (trend filter) |  |  |  |  |  |  |  |
 | 2026-12-08 | Skipped (trend filter) |  |  |  |  |  |  |  |
 | 2026-12-07 | Skipped (trend filter) |  |  |  |  |  |  |  |
@@ -40,7 +41,6 @@ The grey band is where the backtest says the record should sit about 95% of the 
 | 2026-11-13 | Skipped (trend filter) |  |  |  |  |  |  |  |
 | 2026-11-12 | Skipped (trend filter) |  |  |  |  |  |  |  |
 | 2026-11-11 | Skipped (trend filter) |  |  |  |  |  |  |  |
-| 2026-11-10 | Skipped (trend filter) |  |  |  |  |  |  |  |
 
 Settings in use: `00c5314f` (a hash of the strategy settings; a new value means the settings changed).
 
