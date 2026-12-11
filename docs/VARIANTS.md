@@ -12,15 +12,15 @@ Three versions of the strategy run at the same time, each in its own Alpaca pape
 
 | Variant | Days | Trades | Win rate | Avg R | Total R | Backtest avg R | Fill gap (R) | Status |
 |---|---|---|---|---|---|---|---|---|
-| `base` | 43 | 1 | 100% | +1.13 | +1.13 | +0.084 | +0.33 | running, next review at 50 trades |
-| `orb5` | 40 | 33 | 18% | -0.21 | -6.83 | +0.081 | -0.31 | running, next review at 50 trades |
-| `both60` | 40 | 11 | 73% | +0.08 | +0.86 | +0.053 | +0.11 | running, next review at 50 trades |
+| `base` | 44 | 1 | 100% | +1.13 | +1.13 | +0.084 | +0.33 | running, next review at 50 trades |
+| `orb5` | 41 | 34 | 18% | -0.24 | -8.07 | +0.081 | -0.31 | running, next review at 50 trades |
+| `both60` | 41 | 11 | 73% | +0.08 | +0.86 | +0.053 | +0.11 | running, next review at 50 trades |
 
 Execution checks (recorded outcomes):
 
-- `base`: 0 unresolved, 1 missed signals, 0 late closes; record through 2026-12-10.
-- `orb5`: 0 unresolved, 6 missed signals, 1 late closes; record through 2026-12-10.
-- `both60`: 0 unresolved, 1 missed signals, 0 late closes; record through 2026-12-10.
+- `base`: 0 unresolved, 1 missed signals, 0 late closes; record through 2026-12-11.
+- `orb5`: 0 unresolved, 6 missed signals, 1 late closes; record through 2026-12-11.
+- `both60`: 0 unresolved, 1 missed signals, 0 late closes; record through 2026-12-11.
 
 A late close is an execution failure, even if its profit is positive. Results include actual gross fills; account equity can differ because of fees.
 
